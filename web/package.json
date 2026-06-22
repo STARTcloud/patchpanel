@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@dr.pogodin/react-helmet": "^3.0.4",
-    "@highcharts/map-collection": "^2.3.2",
+    "@highcharts/map-collection": "^2.3.3",
     "@highcharts/react": "^5.0.1",
     "@xyflow/react": "^12.4.0",
     "bootstrap": "^5.3.8",
@@ -30,9 +30,9 @@
     "i18next-http-backend": "^4.0.0",
     "loglevel": "^1.9.2",
     "prop-types": "^15.8.1",
-    "react": "^19.2.0",
+    "react": "^19.2.7",
     "react-bootstrap": "^2.10.10",
-    "react-dom": "^19.2.0",
+    "react-dom": "^19.2.7",
     "react-i18next": "^17.0.8",
     "react-router": "^7.9.0",
     "swagger-ui-react": "^5.29.2"
@@ -57,13 +57,13 @@
     "eslint-config-prettier": "^10.0.0",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-jsx-a11y": "^6.10.2",
-    "eslint-plugin-prettier": "^5.5.0",
+    "eslint-plugin-prettier": "^5.5.6",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.1.1",
     "globals": "^17.0.0",
-    "prettier": "^3.8.3",
-    "vite": "^8.0.13",
-    "vitest": "^4.1.0"
+    "prettier": "^3.8.4",
+    "vite": "^8.0.16",
+    "vitest": "^4.1.9"
   },
   "engines": {
     "node": ">=22.0.0"
